@@ -1,13 +1,76 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src</title>
+    <title>Species: Unknown — Contact</title>
   </head>
-  <body>
-    
+  <body class="flex min-h-screen flex-col">
+    <header class="navbar bg-base-200 px-4">
+      <div class="navbar-start">
+        <a href="index.html" class="btn btn-ghost text-lg">Species: Unknown</a>
+      </div>
+
+      <nav class="navbar-center">
+        <ul class="menu menu-horizontal gap-1 px-1">
+          <li><a href="index.html" >Accueil</a></li>
+          <li><a href="jeu.html">Le jeu</a></li>
+          <li><a href="contact.html" class="menu-active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar-end gap-2">
+        <input type="checkbox" value="winter" class="toggle theme-controller" aria-label="Changer de thème" />
+        <button id="toggle-sound" type="button" class="btn btn-sm btn-outline">Son : OFF</button>
+      </div>
+    </header>
+
+    <main class="container mx-auto flex-1 px-4 py-12">
+  <div class="mx-auto max-w-xl">
+    <h1 class="mb-4 text-4xl font-bold">Contact</h1>
+    <p class="mb-8 text-base opacity-80">
+      Une question sur le projet ou envie de recevoir les dernières nouvelles ? Envoyez-nous un message.
+    </p>
+
+    <form id="contact-form" class="card bg-base-200 p-6 shadow-sm space-y-4">
+      <div class="form-control">
+        <label for="user_name" class="label">
+          <span class="label-text">Nom</span>
+        </label>
+        <input id="user_name" name="user_name" type="text" placeholder="Votre nom" class="input input-bordered w-full" required />
+      </div>
+
+      <div class="form-control">
+        <label for="user_email" class="label">
+          <span class="label-text">Courriel</span>
+        </label>
+        <input id="user_email" name="user_email" type="email" placeholder="vous@exemple.com" class="input input-bordered w-full" required />
+      </div>
+
+      <div class="form-control">
+        <label for="message" class="label">
+          <span class="label-text">Message</span>
+        </label>
+        <textarea id="message" name="message" rows="4" placeholder="Votre message..." class="textarea textarea-bordered w-full" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-full">Envoyer</button>
+
+      <!-- Message de succès ou d'erreur EmailJS -->
+      <div id="form-status" class="hidden alert"></div>
+    </form>
+  </div>
+</main>
+
+    <footer class="footer footer-center bg-base-200 text-base-content p-6">
+      <aside>
+        <p>Projet étudiant réalisé par Vincent Quesnel.</p>
+        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

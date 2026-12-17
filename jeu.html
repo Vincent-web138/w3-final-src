@@ -1,13 +1,138 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src</title>
+    <title>Species: Unknown — Le Jeu</title>
   </head>
-  <body>
-    
+  <body class="flex min-h-screen flex-col">
+    <header class="navbar bg-base-200 px-4">
+      <div class="navbar-start">
+        <a href="index.html" class="btn btn-ghost text-lg">Species: Unknown</a>
+      </div>
+
+      <nav class="navbar-center">
+        <ul class="menu menu-horizontal gap-1 px-1">
+          <li><a href="index.html" >Accueil</a></li>
+          <li><a href="jeu.html" class="menu-active">Le jeu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar-end gap-2">
+        <input type="checkbox" value="winter" class="toggle theme-controller" aria-label="Changer de thème" />
+        <button id="toggle-sound" type="button" class="btn btn-sm btn-outline">Son : OFF</button>
+      </div>
+    </header>
+
+    <main class="container mx-auto flex-1 p-6">
+      <!-- Concept et univers -->
+  <section class="game-concept">
+    <h1 class="mb-4 text-4xl font-bold">Le jeu</h1>
+    <p class="max-w-3xl text-base leading-relaxed md:text-lg">
+      Dans <strong>Species: Unknown</strong>, vous incarnez une équipe de mercenaires envoyée à bord de vaisseaux abandonnés pour remplir un contrat. Entre exploration, collecte d'indices et survie face à une créature hostile, chaque décision compte.
+    </p>
+  </section>
+
+  <!-- Parcours du joueur -->
+  <section class="game-zones">
+    <h2 class="mb-6 text-3xl font-bold">Parcours du joueur</h2>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="card bg-base-200 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">1. Préparation</h3>
+          <p>Choix de l'équipement et briefing de la mission avant d'entrer dans le vaisseau.</p>
+        </div>
+      </div>
+
+      <div class="card bg-base-200 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">2. Exploration &amp; enquête</h3>
+          <p>Fouille des salles, activation des systèmes et identification de la menace.</p>
+        </div>
+      </div>
+
+      <div class="card bg-base-200 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">3. Extraction</h3>
+          <p>Survie face à la créature et retour au point d'extraction pour valider le contrat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contrôles avec kbd de daisyUI -->
+  <section class="game-controls">
+    <h2 class="mb-6 text-3xl font-bold">Contrôles</h2>
+    <div class="overflow-x-auto">
+      <table class="table bg-base-200">
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Touche</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Se déplacer</td>
+            <td><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd></td>
+          </tr>
+          <tr>
+            <td>Courir</td>
+            <td><kbd class="kbd">Shift</kbd></td>
+          </tr>
+          <tr>
+            <td>Accroupir</td>
+            <td><kbd class="kbd">CTRL</kbd></td>
+          </tr>
+          <tr>
+            <td>Interagir</td>
+            <td><kbd class="kbd">E</kbd></td>
+          </tr>
+          <tr>
+            <td>Lampe de poche</td>
+            <td><kbd class="kbd">F</kbd></td>
+          </tr>
+          <tr>
+            <td>Utiliser l'objet primaire/ Viser </td>
+            <td><kbd class="kbd">Clic gauche</kbd> / <kbd class="kbd">Clic droit</kbd></td>
+          </tr>
+          <tr>
+            <td>Utiliser l'objet secondaire </td>
+            <td><kbd class="kbd">espace</kbd></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Emplacement pour la touche supplémentaire (ex. galerie PhotoSwipe) -->
+  <section class="game-extra">
+    <h2 class="mb-6 text-3xl font-bold">Galerie</h2>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Tes images WebP/AVIF avec loading="lazy" iront ici -->
+      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
+        <img src="./src/assets/images/photo_1.JPG" alt="contrat">
+      </div>
+      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
+        <img src="./src/assets/images/photo_2.JPG" alt="">
+      </div>
+      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
+        <img src="./src/assets/images/photo_3.JPG" alt="">
+      </div>
+    </div>
+  </section>
+    </main>
+
+    <footer class="footer footer-center bg-base-200 text-base-content p-6">
+      <aside>
+        <p>Projet étudiant réalisé par Vincent Quesnel.</p>
+        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

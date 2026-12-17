@@ -1,2 +1,10 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: night --default, winter;
+}
+
+@theme {
+  --font-display: "Audiowide", sans-serif;
+  --font-sans: "Audiowide", sans-serif;
+}
+
