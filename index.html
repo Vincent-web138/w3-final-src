@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Species: Unknown — Accueil</title>
   </head>
-  <body  class="flex min-h-screen flex-col">
+  <body class="flex min-h-screen flex-col">
     <header class="navbar bg-base-200 px-4">
       <div class="navbar-start">
         <a href="index.html" class="btn btn-ghost text-lg">Species: Unknown</a>
-        <img src="./src/assets/images/rocket.png" alt="logo_jeu">
+        <img src="./src/assets/images/rocket.png" alt="logo_jeu" />
       </div>
 
       <nav class="navbar-center">
@@ -22,79 +22,105 @@
       </nav>
 
       <div class="navbar-end gap-2">
-        <input type="checkbox" value="winter" class="toggle theme-controller" aria-label="Changer de thème" />
-        <button id="toggle-sound" type="button" class="btn btn-sm btn-outline">Son : OFF</button>
+        <input
+          type="checkbox"
+          value="winter"
+          class="toggle theme-controller"
+          aria-label="Changer de thème"
+        />
+        <button id="toggle-sound" type="button" class="btn btn-sm btn-outline">
+          Son : OFF
+        </button>
       </div>
     </header>
 
-    <main  class="container mx-auto flex-1 p-6">
-       <!-- Hero -->
-  <section class="hero relative min-h-[70vh] overflow-hidden bg-base-300">
-  <video
-    id="hero-bg-video"
-    src="./src/assets/videos/Species_Unknown_Stormrock_Major_Update_Trailer.mp4"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="metadata"
-    aria-hidden="true"
-    class="pointer-events-none absolute inset-0 h-full w-full object-cover"
-  >
-    Votre navigateur ne supporte pas la lecture de vidéos HTML5.
-  </video>
+    <main class="container mx-auto flex-1 p-6">
+      <section class="hero relative min-h-[70vh] overflow-hidden bg-base-300">
+        <video
+          id="hero-bg-video"
+          src="./src/assets/videos/Species_Unknown_Stormrock_Major_Update_Trailer.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover"
+        >
+          Votre navigateur ne supporte pas la lecture de vidéos HTML5.
+        </video>
 
-  <!-- Voile sombre pour garder le texte bien lisible -->
-  <div class="pointer-events-none absolute inset-0 bg-base-300/65" aria-hidden="true"></div>
+        <div
+          class="pointer-events-none absolute inset-0 bg-base-300/65"
+          aria-hidden="true"
+        ></div>
 
-  <div class="hero-content relative z-10 text-center">
-    <div class="max-w-2xl">
-      <h1 class="hero-title text-4xl font-bold md:text-6xl">Species: Unknown</h1>
-      <p class="hero-subtitle py-6 text-base md:text-lg">
-        Species: Unknown est un “survival-horror” en coop de 1 à 4 joueurs. Accomplissez des missions à haut risque dans un vaisseau abandonné tout en étant traqué par une créature inconnue. Survivez, améliorez votre équipement, et affrontez chaque nouvelle menace qui rôde dans l'ombre.
-      </p>
-      <div class="hero-cta flex flex-wrap justify-center gap-3">
-        <a href="jeu.html" class="btn btn-primary">Découvrir le jeu</a>
-        <a href="https://store.steampowered.com/app/2747330/Species_Unknown/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-          Voir sur Steam
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-  <!-- Section Lancement -->
-  <section class="lancement container mx-auto px-4 py-16">
-    <h2 class="mb-8 text-center text-3xl font-bold">Lancement</h2>
-    <div class="grid gap-6 md:grid-cols-3">
-      <div class="card bg-base-200 shadow-sm">
-        <div class="card-body">
-          <h3 class="card-title">DATE DE PARUTION</h3>
-          <p>23 oct. 2025.</p>
-        </div>
-      </div>
-
-      <div class="card bg-base-200 shadow-sm">
-        <div class="card-body">
-          <h3 class="card-title">Plateformes</h3>
-          <p>PC (Steam)</p>
-        </div>
-      </div>
-
-      <div class="card bg-base-200 shadow-sm">
-        <div class="card-body">
-          <h3 class="card-title">Accès au jeu</h3>
-          <p>Ajoutez le jeu à votre liste de souhaits ou jouez dès maintenant.</p>
-          <div class="card-actions mt-2 justify-end">
-            <a href="https://store.steampowered.com/app/2747330/Species_Unknown/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-              Page Steam
-            </a>
+        <div class="hero-content relative z-10 text-center">
+          <div class="max-w-2xl">
+            <h1 class="hero-title text-4xl font-bold md:text-6xl">
+              Species: Unknown
+            </h1>
+            <p class="hero-subtitle py-6 text-base md:text-lg">
+              Species: Unknown est un “survival-horror” en coop de 1 à 4
+              joueurs. Accomplissez des missions à haut risque dans un vaisseau
+              abandonné tout en étant traqué par une créature inconnue.
+              Survivez, améliorez votre équipement, et affrontez chaque nouvelle
+              menace qui rôde dans l'ombre.
+            </p>
+            <div class="hero-cta flex flex-wrap justify-center gap-3">
+              <a href="jeu.html" class="btn btn-primary">Découvrir le jeu</a>
+              <a
+                href="https://store.steampowered.com/app/2747330/Species_Unknown/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Voir sur Steam
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
+
+      <!-- Section Lancement -->
+      <section class="lancement container mx-auto px-4 py-16">
+        <h2 class="mb-8 text-center text-3xl font-bold">Lancement</h2>
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="card bg-base-200 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">DATE DE PARUTION</h3>
+              <p>23 oct. 2025.</p>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">Plateformes</h3>
+              <p>PC (Steam)</p>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">Accès au jeu</h3>
+              <p>
+                Ajoutez le jeu à votre liste de souhaits ou jouez dès
+                maintenant.
+              </p>
+              <div class="card-actions mt-2 justify-end">
+                <a
+                  href="https://store.steampowered.com/app/2747330/Species_Unknown/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Page Steam
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="footer footer-center bg-base-200 text-base-content p-6">

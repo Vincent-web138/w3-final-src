@@ -36,7 +36,8 @@ if (formulaire && retour) {
       })
       .catch(() => {
         retour.className = "alert alert-error";
-        retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard.";
+        retour.textContent =
+          "Oups ! L'envoi a échoué. Veuillez réessayer plus tard.";
       })
       .finally(() => {
         if (bouton) bouton.disabled = false;
