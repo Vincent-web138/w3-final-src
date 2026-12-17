@@ -2,14 +2,15 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/public/rocket.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Species: Unknown — Le Jeu</title>
   </head>
-  <body class="flex min-h-screen flex-col">
+  <body  class="flex min-h-screen flex-col">
     <header class="navbar bg-base-200 px-4">
       <div class="navbar-start">
         <a href="index.html" class="btn btn-ghost text-lg">Species: Unknown</a>
+        <img src="./src/assets/images/rocket.png" alt="logo_jeu">
       </div>
 
       <nav class="navbar-center">
@@ -26,12 +27,12 @@
       </div>
     </header>
 
-    <main class="container mx-auto flex-1 p-6">
+    <main  class="container mx-auto flex-1 p-6">
       <!-- Concept et univers -->
   <section class="game-concept">
     <h1 class="mb-4 text-4xl font-bold">Le jeu</h1>
     <p class="max-w-3xl text-base leading-relaxed md:text-lg">
-      Dans <strong>Species: Unknown</strong>, vous incarnez une équipe de mercenaires envoyée à bord de vaisseaux abandonnés pour remplir un contrat. Entre exploration, collecte d'indices et survie face à une créature hostile, chaque décision compte.
+      Dans <strong>Species: Unknown</strong>, vous incarnez une équipe de mercenaires envoyée à bord d'un vaisseau ou une base planétaire pour remplir un contrat. Entre exploration, collecte d'indices et survie face à une créature hostile, chaque décision compte.
     </p>
   </section>
 
@@ -56,11 +57,25 @@
       <div class="card bg-base-200 shadow-sm">
         <div class="card-body">
           <h3 class="card-title">3. Extraction</h3>
-          <p>Survie face à la créature et retour au point d'extraction pour valider le contrat.</p>
+          <p>Survie, capture ou élimine la créature et retour au point d'extraction pour valider le contrat.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <section class="game-video">
+  <h2 class="mb-6 text-3xl font-bold">Aperçu vidéo</h2>
+  <video
+    id="game-video-player"
+    src="./src/assets/videos/Species_Unknown_Early_Access_Trailer.mp4"
+    controls
+    preload="metadata"
+    class="max-w-4xl rounded-box shadow-md"
+  >
+    Votre navigateur ne supporte pas la lecture de vidéos HTML5.
+  </video>
+</section>
+
 
   <!-- Contrôles avec kbd de daisyUI -->
   <section class="game-controls">
@@ -107,22 +122,21 @@
     </div>
   </section>
 
-  <!-- Emplacement pour la touche supplémentaire (ex. galerie PhotoSwipe) -->
   <section class="game-extra">
-    <h2 class="mb-6 text-3xl font-bold">Galerie</h2>
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      <!-- Tes images WebP/AVIF avec loading="lazy" iront ici -->
-      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
-        <img src="./src/assets/images/photo_1.JPG" alt="contrat">
-      </div>
-      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
-        <img src="./src/assets/images/photo_2.JPG" alt="">
-      </div>
-      <div class="flex h-48 items-center justify-center rounded-box bg-base-200 text-sm opacity-70">
-        <img src="./src/assets/images/photo_3.JPG" alt="">
-      </div>
-    </div>
-  </section>
+  <h2 class="mb-6 text-3xl font-bold">Galerie</h2>
+  <div id="galerie" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <a href="./src/assets/images/photo_1.JPG" data-pswp-width="1920" data-pswp-height="1080" class="block overflow-hidden rounded-box">
+      <img src="./src/assets/images/photo-1-mini.webp" alt="Capture 1 de Species: Unknown" loading="lazy" class="h-48 w-full object-cover" />
+    </a>
+    <a href="./src/assets/images/photo_2.JPG" data-pswp-width="1920" data-pswp-height="1080" class="block overflow-hidden rounded-box">
+      <img src="./src/assets/images/photo-2-mini.webp" alt="Capture 2 de Species: Unknown" loading="lazy" class="h-48 w-full object-cover" />
+    </a>
+    <a href="./src/assets/images/photo_3.JPG" data-pswp-width="1920" data-pswp-height="1080" class="block overflow-hidden rounded-box">
+      <img src="./src/assets/images/photo-3-mini.webp" alt="Capture 3 de Species: Unknown" loading="lazy" class="h-48 w-full object-cover" />
+    </a>
+  </div>
+</section>
+
     </main>
 
     <footer class="footer footer-center bg-base-200 text-base-content p-6">
